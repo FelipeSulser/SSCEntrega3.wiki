@@ -1,0 +1,1 @@
+Usad el módulo del triángulo e ir a http://localhost:8080/SSCEntrega3-war/
