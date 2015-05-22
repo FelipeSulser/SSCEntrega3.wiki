@@ -1,0 +1,2 @@
+#javax.el.ELException: /index.xhtml: The class 'controller.SesionBean' does not have the property 'user'.
+Me sale cuando trato de hacer login con un usuario profesional. No tenía  la jbcd conectada. Cuando hago connect, deploy y vuelvo a ejecutar, me vuelve a salir. Paro el servidor, vuelvo a hacer deploy y run y me vuelve a salir. Clean and build, deploy y ya no me sale.
