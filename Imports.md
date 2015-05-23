@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/14429729/injecting-beans-in-jsf-2-0
